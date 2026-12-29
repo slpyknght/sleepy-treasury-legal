@@ -1,0 +1,9 @@
+body{margin:0;background:#0f1716;color:#e9efeb;font:16px/1.5 system-ui,sans-serif;color-scheme:dark}
+main{max-width:44rem;margin:0 auto;padding:2rem 1.25rem 3rem}
+h1{margin:1.5rem 0 0;font-size:1.75rem;line-height:1.2}
+h2{margin:2rem 0 0;font-size:1.0625rem}
+p,ul{margin:.5rem 0 0}
+ul{display:grid;gap:.375rem;padding-left:1.25rem}
+.muted{color:#9db0a9}
+a{color:#e6b45c}
+footer{display:flex;gap:1.25rem;margin-top:2.5rem;padding-top:1rem;border-top:1px solid #2b3b37}
